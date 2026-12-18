@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "updated": "2026-12-18",
+  "description": "SchnitzelBootstrapper DataModel memory-offset profiles, one per Roblox Windows build, keyed by the build hash (OffsetProfile.Version). Newest builds first. The bootstrapper matches the running build's hash and VALIDATES every offset live against the running client before using it (fail-closed: a stale or wrong entry falls back to the built-in seed / AI mode). Offsets are plain byte-offset numbers, no personal data. A value of -1 means that field is not pinned on any build yet. Builds 0.750 and 0.751.x currently share the same DataModel layout.",
+  "profiles": [
+    {
+      "Version": "version-43c2aca1168645f1",
+      "FileVersion": "0.751.0.7511594",
+      "Anchor": { "FakeDataModelPointerRva": 0, "RealDataModelDeref": -1 },
+      "Instance": { "Parent": 96, "Name": 104, "ClassDescriptor": 24, "ClassNameInDescriptor": 8, "ChildrenStart": 112, "ChildrenEndDelta": 8, "ChildStride": 16 },
+      "DataModel": { "PlaceId": 424, "Workspace": 360 },
+      "Lighting": { "FogEnd": 280, "FogStart": 284, "FogColor": 220, "Brightness": 260, "Ambient": 184, "OutdoorAmbient": 232, "ExposureCompensation": 272, "GlobalShadows": 310, "ClockTime": -1, "Sky": 440 },
+      "Sky": { "SkyboxUp": 464, "SkyboxBk": 224, "SkyboxDn": 272, "SkyboxFt": 320, "SkyboxLf": 368, "SkyboxRt": 416, "StarCount": 560, "SunAngularSize": -1, "MoonAngularSize": -1 },
+      "Camera": { "FieldOfView": 296, "FieldOfViewRadians": true, "Position": 228, "Rotation": 192, "CurrentCamera": -1 },
+      "Gui": { "ImageLabelImage": 1856 }
+    },
+    {
+      "Version": "version-dd5930ab197f4590",
+      "FileVersion": "0.751.0.7511591",
+      "Anchor": { "FakeDataModelPointerRva": 0, "RealDataModelDeref": -1 },
+      "Instance": { "Parent": 96, "Name": 104, "ClassDescriptor": 24, "ClassNameInDescriptor": 8, "ChildrenStart": 112, "ChildrenEndDelta": 8, "ChildStride": 16 },
+      "DataModel": { "PlaceId": 424, "Workspace": 360 },
+      "Lighting": { "FogEnd": 280, "FogStart": 284, "FogColor": 220, "Brightness": 260, "Ambient": 184, "OutdoorAmbient": 232, "ExposureCompensation": 272, "GlobalShadows": 310, "ClockTime": -1, "Sky": 440 },
+      "Sky": { "SkyboxUp": 464, "SkyboxBk": 224, "SkyboxDn": 272, "SkyboxFt": 320, "SkyboxLf": 368, "SkyboxRt": 416, "StarCount": 560, "SunAngularSize": -1, "MoonAngularSize": -1 },
+      "Camera": { "FieldOfView": 296, "FieldOfViewRadians": true, "Position": 228, "Rotation": 192, "CurrentCamera": -1 },
+      "Gui": { "ImageLabelImage": 1856 }
+    },
+    {
+      "Version": "version-70bb79661b974de9",
+      "FileVersion": "0.750.0.7502041",
+      "Anchor": { "FakeDataModelPointerRva": 0, "RealDataModelDeref": -1 },
+      "Instance": { "Parent": 96, "Name": 104, "ClassDescriptor": 24, "ClassNameInDescriptor": 8, "ChildrenStart": 112, "ChildrenEndDelta": 8, "ChildStride": 16 },
+      "DataModel": { "PlaceId": 424, "Workspace": 360 },
+      "Lighting": { "FogEnd": 280, "FogStart": 284, "FogColor": 220, "Brightness": 260, "Ambient": 184, "OutdoorAmbient": 232, "ExposureCompensation": 272, "GlobalShadows": 310, "ClockTime": -1, "Sky": 440 },
+      "Sky": { "SkyboxUp": 464, "SkyboxBk": 224, "SkyboxDn": 272, "SkyboxFt": 320, "SkyboxLf": 368, "SkyboxRt": 416, "StarCount": 560, "SunAngularSize": -1, "MoonAngularSize": -1 },
+      "Camera": { "FieldOfView": 296, "FieldOfViewRadians": true, "Position": 228, "Rotation": 192, "CurrentCamera": -1 },
+      "Gui": { "ImageLabelImage": 1856 }
+    }
+  ]
+}
